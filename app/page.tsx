@@ -157,12 +157,7 @@ function Problem() {
                   <Icon className="text-[#8E24AA]" size={24} />
                 </div>
                 <h3 className="font-bold text-lg mb-2">{title}</h3>
-                <p className="text-white/50 text-sm leading-relaxed">
-                  {title === "Lost Business Cards" && "Cards pile up and disappear — that valuable contact from last week's conference? Gone."}
-                  {title === "Manual Data Entry" && "Hours wasted typing contact info into spreadsheets that never stay organized."}
-                  {title === "Uncontrolled Sharing" && "No idea who has your contact details or how they're being used after networking."}
-                  {title === "Lost Context" && "Forget who you met and where — names and faces blur after a busy conference week."}
-                </p>
+                <p className="text-white/50 text-sm leading-relaxed">{desc}</p>
               </GlassCard>
             </motion.div>
           ))}
